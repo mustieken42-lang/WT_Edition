@@ -1,0 +1,18 @@
+(version 1)
+
+# 230V ile dusuk gerilim arasi izolasyon (takviyeli izolasyon icin >= 6 mm creepage).
+# Bos (unconnected) pinler haric: bunlar fiziksel olarak parcanin sebeke tarafindadir.
+(rule "Sebeke-DusukGerilim izolasyon"
+  (constraint clearance (min 6mm))
+  (condition "A.NetClass == 'Mains' && B.NetClass != 'Mains' && B.Type != 'Edge' && !(B.NetName == 'unconnected-*')"))
+
+# Sebeke iletkenleri arasi (L-N, faz-yuk): yol ve bakir icin >= 2 mm.
+# Ayni parcanin pinleri (TO-220, DIP) kilif geometrisiyle sabit oldugu icin pad-pad haric.
+(rule "Sebeke-Sebeke"
+  (constraint clearance (min 2mm))
+  (condition "A.NetClass == 'Mains' && B.NetClass == 'Mains' && (A.Type != 'Pad' || B.Type != 'Pad')"))
+
+# Sebeke iletkenleri kart kenarina en az 2.5 mm
+(rule "Sebeke-kenar"
+  (constraint edge_clearance (min 2.5mm))
+  (condition "A.NetClass == 'Mains'"))

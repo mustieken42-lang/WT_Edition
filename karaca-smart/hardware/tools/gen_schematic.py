@@ -97,12 +97,37 @@ def symbol_pins(sym):
 
 
 # ------------------------------------------------------------------ model ---
+FP_DEFAULT = {
+    "Device:R": "Resistor_SMD:R_0805_2012Metric",
+    "Device:C": "Capacitor_SMD:C_0805_2012Metric",
+    "Device:C_Polarized": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+    "Device:D": "Diode_SMD:D_SOD-123",
+    "Device:D_Schottky": "Diode_SMD:D_SOD-123",
+    "Device:LED": "LED_SMD:LED_0805_2012Metric",
+    "Device:Fuse": "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Inline_P20.00x5.00mm_D1.05mm_Horizontal",
+    "Device:Varistor": "Varistor:RV_Disc_D15.5mm_W4.4mm_P7.5mm",
+    "Relay_SolidState:MOC3063M": "Package_DIP:DIP-6_W10.16mm",
+    "Isolator:LTV-814": "Package_DIP:DIP-4_W10.16mm",
+    "Switch:SW_Push": "Button_Switch_THT:SW_PUSH_6mm",
+    "Connector:Screw_Terminal_01x02":
+        "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+}
+for _n in range(2, 7):
+    FP_DEFAULT["Connector_Generic:Conn_01x%02d" % _n] = \
+        "Connector_JST:JST_XH_B%dB-XH-A_1x%02d_P2.50mm_Vertical" % (_n, _n)
+FP_MAINS_R = "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+
+
 class Part:
     def __init__(self, ref, lib_id, value, nets, text_side=None, footprint=""):
         self.ref, self.lib_id, self.value, self.nets = ref, lib_id, value, nets
         self.text_side = text_side
-        self.footprint = footprint
         self.sym = flat_symbol(lib_id)
+        if not footprint:
+            footprint = FP_DEFAULT.get(lib_id, "")
+        if not footprint:
+            footprint = next((str(p[2]) for p in find(self.sym, "property") if p[1] == "Footprint"), "")
+        self.footprint = footprint
         self.pins = symbol_pins(self.sym)
         for p in nets:
             if p not in self.pins:
@@ -388,9 +413,9 @@ def triac_channel(idx, gpio, heater_net, j_ref, j_val, refs):
     return [
         R(r_led, "150R", gpio, a),
         Part(u, "Relay_SolidState:MOC3063M", "MOC3063M", {"1": a, "2": "GND", "4": g, "6": mt2r}),
-        R(r_mt2, "360R 0.5W", "L_SW", mt2r),
+        R(r_mt2, "360R 0.5W", "L_SW", mt2r, footprint=FP_MAINS_R),
         Part(q, "Triac_Thyristor:BTA16-600BW", "BTA16-600BW", {"2": "L_SW", "1": heater_net, "3": g}),
-        R(r_g, "330R", g, heater_net),
+        R(r_g, "330R", g, heater_net, footprint="Resistor_SMD:R_1206_3216Metric"),
         CONN(j_ref, 2, j_val, [heater_net, "AC_N"], screw=True),
     ]
 
@@ -403,7 +428,8 @@ def design():
             CONN("J1", 2, "AC giris (L, N)", ["AC_L_IN", "AC_N"], screw=True),
             Part("F1", "Device:Fuse", "T10A 250V", {"1": "AC_L_IN", "2": "AC_L"}),
             Part("RV1", "Device:Varistor", "S14K275", {"1": "AC_L", "2": "AC_N"}),
-            Part("F2", "Device:Fuse", "T1A 250V", {"1": "AC_L", "2": "AC_L_PSU"}),
+            Part("F2", "Device:Fuse", "T1A 250V (TR5)", {"1": "AC_L", "2": "AC_L_PSU"},
+                 footprint="Fuse:Fuse_Littelfuse_372_D8.50mm"),
             Part("PS1", "Converter_ACDC:HLK-10M05", "HLK-10M05 (5V 2A)",
                  {"1": "AC_L_PSU", "2": "AC_N", "3": "GND", "4": "+5V"}),
             Part("PS2", "Converter_ACDC:HLK-10M12", "HLK-10M12 (12V 0.8A)",
@@ -415,13 +441,13 @@ def design():
 
     blocks.append(Block(
         "2) ANA GUVENLIK ROLESI + DONANIM WATCHDOG", [
-            Part("K1", "Relay:G5LE-1", "G5LE-1 5V 10A",
-                 {"1": "AC_L", "3": "L_SW", "4": "NC", "2": "RLY_COIL_N", "5": "+5V"}),
+            Part("K1", "Relay:FINDER-40.31", "Finder 40.31 5V 10A",
+                 {"11": "AC_L", "14": "L_SW", "12": "NC", "A1": "+5V", "A2": "RLY_COIL_N"}),
             D("D1", "1N4148W", "+5V", "RLY_COIL_N"),
             NMOS("Q1", "WDT_GATE", "GND", "RLY_COIL_N"),
             C("C1", "1uF", "WDT_PULSE", "WDT_AC"),
-            D("D2", "BAT54", "WDT_AC", "GND", lib="Device:D_Schottky"),
-            D("D3", "BAT54", "WDT_GATE", "WDT_AC", lib="Device:D_Schottky"),
+            D("D2", "B5819W", "WDT_AC", "GND", lib="Device:D_Schottky"),
+            D("D3", "B5819W", "WDT_GATE", "WDT_AC", lib="Device:D_Schottky"),
             C("C2", "1uF", "WDT_GATE", "GND"),
             R("R1", "100k", "WDT_GATE", "GND"),
         ], 250, danger=True,
@@ -441,8 +467,8 @@ def design():
 
     blocks.append(Block(
         "4) SIFIR GECIS ALGILAMA   [!] SEBEKE GERILIMI", [
-            R("R8", "100k 0.5W", "AC_L", "ZC_A"),
-            R("R9", "100k 0.5W", "AC_N", "ZC_B"),
+            R("R8", "100k 0.5W", "AC_L", "ZC_A", footprint=FP_MAINS_R),
+            R("R9", "100k 0.5W", "AC_N", "ZC_B", footprint=FP_MAINS_R),
             Part("U3", "Isolator:LTV-814", "LTV-814", {"1": "ZC_A", "2": "ZC_B", "3": "GND", "4": "ZC_IN"}),
             R("R10", "10k", "+3V3", "ZC_IN"),
         ], 170, danger=True))
@@ -480,7 +506,9 @@ def design():
             Part("SW1", "Switch:SW_Push", "RESET", {"1": "EN", "2": "GND"}),
             R("R13", "10k", "+3V3", "BOOT"),
             Part("SW2", "Switch:SW_Push", "BOOT", {"1": "BOOT", "2": "GND"}),
-            CONN("J4", 6, "Programlama (UART)", ["+3V3", "TXD0", "RXD0", "EN", "BOOT", "GND"]),
+            Part("J4", "Connector_Generic:Conn_01x06", "Programlama (UART)",
+                 {"1": "+3V3", "2": "TXD0", "3": "RXD0", "4": "EN", "5": "BOOT", "6": "GND"},
+                 footprint="Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"),
             R("R14", "1k", "STATUS_LED", "LED_A"),
             D("D4", "LED yesil", "GND", "LED_A", lib="Device:LED"),
         ], 370,
@@ -516,7 +544,7 @@ def design():
         "8) DAMACANA POMPASI + SEVIYE + DEBI + TERAZI", [
             CONN("J13", 2, "Tasma samandirasi (NC)", ["+12V", "PUMP_V"]),
             CONN("J14", 2, "Pompa 12V", ["PUMP_V", "PUMP_SW"]),
-            D("D5", "SS34", "PUMP_V", "PUMP_SW", lib="Device:D_Schottky"),
+            D("D5", "SS34", "PUMP_V", "PUMP_SW", lib="Device:D_Schottky", footprint="Diode_SMD:D_SMA"),
             NMOS("Q5", "PUMP_G", "GND_P", "PUMP_SW"),
             R("R30", "100R", "PUMP_EN", "PUMP_G"),
             R("R31", "100k", "PUMP_G", "GND_P"),

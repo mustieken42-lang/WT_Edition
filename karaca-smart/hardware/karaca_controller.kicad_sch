@@ -1559,7 +1559,7 @@
         )
       )
     )
-    (symbol "Relay:G5LE-1"
+    (symbol "Relay:FINDER-40.31"
       (in_bom yes)
       (on_board yes)
       (property "Reference" "K"
@@ -1571,7 +1571,7 @@
           (justify left)
         )
       )
-      (property "Value" "G5LE-1"
+      (property "Value" "FINDER-40.31"
         (at 11.43 1.27 0)
         (effects
           (font
@@ -1580,16 +1580,15 @@
           (justify left)
         )
       )
-      (property "Footprint" "Relay_THT:Relay_SPDT_Omron-G5LE-1"
-        (at 11.43 -1.27 0)
+      (property "Footprint" "Relay_THT:Relay_SPDT_Finder_40.31"
+        (at 28.956 -1.016 0)
         (effects
           (font
             (size 1.27 1.27)
-          )
-          (justify left) hide
+          ) hide
         )
       )
-      (property "Datasheet" "http://www.omron.com/ecb/products/pdf/en-g5le.pdf"
+      (property "Datasheet" "http://gfinder.findernet.com/assets/Series/353/S40EN.pdf"
         (at 0 0 0)
         (effects
           (font
@@ -1597,7 +1596,7 @@
           ) hide
         )
       )
-      (property "ki_keywords" "Miniature Single Pole Relay"
+      (property "ki_keywords" "Single Pole Relay"
         (at 0 0 0)
         (effects
           (font
@@ -1605,7 +1604,7 @@
           ) hide
         )
       )
-      (property "ki_description" "Omron G5LE relay, Miniature Single Pole, SPDT, 10A"
+      (property "ki_description" "FINDER 40.31, Single Pole Relay, 3.5mm Pitch, 10A"
         (at 0 0 0)
         (effects
           (font
@@ -1613,7 +1612,7 @@
           ) hide
         )
       )
-      (property "ki_fp_filters" "Relay*SPDT*Omron*G5LE?1*"
+      (property "ki_fp_filters" "Relay*SPDT*Finder*40.31*"
         (at 0 0 0)
         (effects
           (font
@@ -1621,7 +1620,7 @@
           ) hide
         )
       )
-      (symbol "G5LE-1_0_0"
+      (symbol "FINDER-40.31_0_0"
         (polyline
           (pts
             (xy 7.62 5.08)
@@ -1638,7 +1637,7 @@
           )
         )
       )
-      (symbol "G5LE-1_0_1"
+      (symbol "FINDER-40.31_0_1"
         (rectangle
           (start -10.16 5.08)
           (end 10.16 -5.08)
@@ -1807,7 +1806,7 @@
           )
         )
       )
-      (symbol "G5LE-1_1_1"
+      (symbol "FINDER-40.31_1_1"
         (pin passive line
           (at 5.08 -7.62 90)
           (length 2.54)
@@ -1818,43 +1817,7 @@
               )
             )
           )
-          (number "1"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at -5.08 -7.62 90)
-          (length 2.54)
-          (name "~"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "2"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 7.62 7.62 270)
-          (length 2.54)
-          (name "~"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "3"
+          (number "11"
             (effects
               (font
                 (size 1.27 1.27)
@@ -1872,7 +1835,25 @@
               )
             )
           )
-          (number "4"
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 7.62 7.62 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "14"
             (effects
               (font
                 (size 1.27 1.27)
@@ -1890,7 +1871,25 @@
               )
             )
           )
-          (number "5"
+          (number "A1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -7.62 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A2"
             (effects
               (font
                 (size 1.27 1.27)
@@ -6343,7 +6342,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
       (at 39.37 34.29 0)
       (effects
         (font
@@ -6444,7 +6443,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Inline_P20.00x5.00mm_D1.05mm_Horizontal"
       (at 64.77 46.99 0)
       (effects
         (font
@@ -6545,7 +6544,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Varistor:RV_Disc_D15.5mm_W4.4mm_P7.5mm"
       (at 86.36 44.45 0)
       (effects
         (font
@@ -6637,7 +6636,7 @@
         (justify left)
       )
     )
-    (property "Value" "T1A 250V"
+    (property "Value" "T1A 250V (TR5)"
       (at 107.95 45.72 0)
       (effects
         (font
@@ -6646,7 +6645,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Fuse:Fuse_Littelfuse_372_D8.50mm"
       (at 105.41 44.45 0)
       (effects
         (font
@@ -6723,14 +6722,14 @@
   )
   (symbol
     (lib_id "Converter_ACDC:HLK-10M05")
-    (at 146.05 41.91 0)
+    (at 152.4 41.91 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "233f316b-557d-523b-ad73-491f90a1d42d")
     (property "Reference" "PS1"
-      (at 146.05 33.63 0)
+      (at 152.4 33.63 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6738,15 +6737,15 @@
       )
     )
     (property "Value" "HLK-10M05 (5V 2A)"
-      (at 146.05 35.83 0)
+      (at 152.4 35.83 0)
       (effects
         (font
           (size 1.27 1.27)
         )
       )
     )
-    (property "Footprint" ""
-      (at 146.05 41.91 0)
+    (property "Footprint" "Converter_ACDC:Converter_ACDC_Hi-Link_HLK-10Mxx"
+      (at 152.4 41.91 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6754,7 +6753,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 146.05 41.91 0)
+      (at 152.4 41.91 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6784,8 +6783,8 @@
   )
   (wire
     (pts
-      (xy 135.89 39.37)
-      (xy 133.35 39.37)
+      (xy 142.24 39.37)
+      (xy 139.7 39.37)
     )
     (stroke
       (width 0)
@@ -6794,7 +6793,7 @@
     (uuid "f9cb626a-8b57-55e3-a9a7-77dcfb2c1c22")
   )
   (label "AC_L_PSU"
-    (at 133.35 39.37 180)
+    (at 139.7 39.37 180)
     (fields_autoplaced)
     (effects
       (font
@@ -6806,8 +6805,8 @@
   )
   (wire
     (pts
-      (xy 135.89 44.45)
-      (xy 133.35 44.45)
+      (xy 142.24 44.45)
+      (xy 139.7 44.45)
     )
     (stroke
       (width 0)
@@ -6816,7 +6815,7 @@
     (uuid "9a15d819-7a60-5c3d-b579-51387a453d86")
   )
   (label "AC_N"
-    (at 133.35 44.45 180)
+    (at 139.7 44.45 180)
     (fields_autoplaced)
     (effects
       (font
@@ -6828,8 +6827,8 @@
   )
   (wire
     (pts
-      (xy 156.21 44.45)
-      (xy 158.75 44.45)
+      (xy 162.56 44.45)
+      (xy 165.1 44.45)
     )
     (stroke
       (width 0)
@@ -6839,14 +6838,14 @@
   )
   (symbol
     (lib_id "power:GND")
-    (at 158.75 44.45 90)
+    (at 165.1 44.45 90)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "3ce13fb9-41b9-5db4-a6bf-2b8526bf60ae")
     (property "Reference" "#PWR001"
-      (at 158.75 44.45 0)
+      (at 165.1 44.45 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6854,7 +6853,7 @@
       )
     )
     (property "Value" "GND"
-      (at 163.83 44.45 0)
+      (at 170.18 44.45 0)
       (effects
         (font
           (size 1 1)
@@ -6862,7 +6861,7 @@
       )
     )
     (property "Footprint" ""
-      (at 158.75 44.45 0)
+      (at 165.1 44.45 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6870,7 +6869,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 158.75 44.45 0)
+      (at 165.1 44.45 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6891,8 +6890,8 @@
   )
   (wire
     (pts
-      (xy 156.21 39.37)
-      (xy 158.75 39.37)
+      (xy 162.56 39.37)
+      (xy 165.1 39.37)
     )
     (stroke
       (width 0)
@@ -6902,14 +6901,14 @@
   )
   (symbol
     (lib_id "power:+5V")
-    (at 158.75 39.37 270)
+    (at 165.1 39.37 270)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "a7cbb51e-956e-567d-a918-9b9211f19d01")
     (property "Reference" "#PWR002"
-      (at 158.75 39.37 0)
+      (at 165.1 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6917,7 +6916,7 @@
       )
     )
     (property "Value" "+5V"
-      (at 163.83 39.37 0)
+      (at 170.18 39.37 0)
       (effects
         (font
           (size 1 1)
@@ -6925,7 +6924,7 @@
       )
     )
     (property "Footprint" ""
-      (at 158.75 39.37 0)
+      (at 165.1 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6933,7 +6932,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 158.75 39.37 0)
+      (at 165.1 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6954,14 +6953,14 @@
   )
   (symbol
     (lib_id "Converter_ACDC:HLK-10M12")
-    (at 189.23 41.91 0)
+    (at 195.58 41.91 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "411b5a8e-969a-5b4c-acd1-9302b6a28532")
     (property "Reference" "PS2"
-      (at 189.23 33.63 0)
+      (at 195.58 33.63 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6969,15 +6968,15 @@
       )
     )
     (property "Value" "HLK-10M12 (12V 0.8A)"
-      (at 189.23 35.83 0)
+      (at 195.58 35.83 0)
       (effects
         (font
           (size 1.27 1.27)
         )
       )
     )
-    (property "Footprint" ""
-      (at 189.23 41.91 0)
+    (property "Footprint" "Converter_ACDC:Converter_ACDC_Hi-Link_HLK-10Mxx"
+      (at 195.58 41.91 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -6985,7 +6984,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 189.23 41.91 0)
+      (at 195.58 41.91 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7015,8 +7014,8 @@
   )
   (wire
     (pts
-      (xy 179.07 39.37)
-      (xy 176.53 39.37)
+      (xy 185.42 39.37)
+      (xy 182.88 39.37)
     )
     (stroke
       (width 0)
@@ -7025,7 +7024,7 @@
     (uuid "c3295bbf-4001-5e02-aa37-db9da6fe08d3")
   )
   (label "AC_L_PSU"
-    (at 176.53 39.37 180)
+    (at 182.88 39.37 180)
     (fields_autoplaced)
     (effects
       (font
@@ -7037,8 +7036,8 @@
   )
   (wire
     (pts
-      (xy 179.07 44.45)
-      (xy 176.53 44.45)
+      (xy 185.42 44.45)
+      (xy 182.88 44.45)
     )
     (stroke
       (width 0)
@@ -7047,7 +7046,7 @@
     (uuid "a1722755-db7e-5799-b6da-9f8a61dd3781")
   )
   (label "AC_N"
-    (at 176.53 44.45 180)
+    (at 182.88 44.45 180)
     (fields_autoplaced)
     (effects
       (font
@@ -7059,8 +7058,8 @@
   )
   (wire
     (pts
-      (xy 199.39 44.45)
-      (xy 201.93 44.45)
+      (xy 205.74 44.45)
+      (xy 208.28 44.45)
     )
     (stroke
       (width 0)
@@ -7069,7 +7068,7 @@
     (uuid "5b3e49d4-7a8a-5b35-803c-a92ba2f3c1f1")
   )
   (label "GND_P"
-    (at 201.93 44.45 0)
+    (at 208.28 44.45 0)
     (fields_autoplaced)
     (effects
       (font
@@ -7081,8 +7080,8 @@
   )
   (wire
     (pts
-      (xy 199.39 39.37)
-      (xy 201.93 39.37)
+      (xy 205.74 39.37)
+      (xy 208.28 39.37)
     )
     (stroke
       (width 0)
@@ -7092,14 +7091,14 @@
   )
   (symbol
     (lib_id "power:+12V")
-    (at 201.93 39.37 270)
+    (at 208.28 39.37 270)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "fd4284ac-8938-57d1-828e-d3d8de87d0d1")
     (property "Reference" "#PWR003"
-      (at 201.93 39.37 0)
+      (at 208.28 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7107,7 +7106,7 @@
       )
     )
     (property "Value" "+12V"
-      (at 207.01 39.37 0)
+      (at 213.36 39.37 0)
       (effects
         (font
           (size 1 1)
@@ -7115,7 +7114,7 @@
       )
     )
     (property "Footprint" ""
-      (at 201.93 39.37 0)
+      (at 208.28 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7123,7 +7122,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 201.93 39.37 0)
+      (at 208.28 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7324,7 +7323,7 @@
     (uuid "61de2033-d5ef-5d7f-9435-18ccbd8c2dbf")
   )
   (symbol
-    (lib_id "Relay:G5LE-1")
+    (lib_id "Relay:FINDER-40.31")
     (at 287.02 48.26 0)
     (unit 1)
     (in_bom yes)
@@ -7340,7 +7339,7 @@
         (justify left)
       )
     )
-    (property "Value" "G5LE-1 5V 10A"
+    (property "Value" "Finder 40.31 5V 10A"
       (at 297.18 49.53 0)
       (effects
         (font
@@ -7349,7 +7348,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Relay_THT:Relay_SPDT_Finder_40.31"
       (at 287.02 48.26 0)
       (effects
         (font
@@ -7365,19 +7364,19 @@
         ) hide
       )
     )
-    (pin "1"
+    (pin "11"
       (uuid "93dd752f-38e5-5376-8079-f3978f41d204")
     )
-    (pin "2"
+    (pin "12"
       (uuid "589be136-d539-56fb-acd2-ac5194536407")
     )
-    (pin "3"
+    (pin "14"
       (uuid "ad7d85d5-65c5-53a5-a369-0b48e1a44e81")
     )
-    (pin "4"
+    (pin "A1"
       (uuid "6a0b9e61-4006-516a-af81-df1531b0b33d")
     )
-    (pin "5"
+    (pin "A2"
       (uuid "698ec958-6d80-5b78-a2f5-f433b18a24ee")
     )
     (instances
@@ -7411,27 +7410,9 @@
     )
     (uuid "91a00c3b-ad48-5a58-969d-e464cff55709")
   )
-  (wire
-    (pts
-      (xy 281.94 55.88)
-      (xy 281.94 58.42)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
+  (no_connect
+    (at 289.56 40.64)
     (uuid "517573bb-1922-5988-90a5-008f84db5c05")
-  )
-  (label "RLY_COIL_N"
-    (at 281.94 58.42 270)
-    (fields_autoplaced)
-    (effects
-      (font
-        (size 1.27 1.27)
-      )
-      (justify right bottom)
-    )
-    (uuid "ab3ded85-c395-51c6-a55a-6e6ddc839556")
   )
   (wire
     (pts
@@ -7442,7 +7423,7 @@
       (width 0)
       (type default)
     )
-    (uuid "331ef9cc-3d28-50d6-b42d-af980bca72b1")
+    (uuid "ab3ded85-c395-51c6-a55a-6e6ddc839556")
   )
   (label "L_SW"
     (at 294.64 38.1 90)
@@ -7453,11 +7434,7 @@
       )
       (justify left bottom)
     )
-    (uuid "71683a97-4b09-5f47-a91e-ce7ac3ff421a")
-  )
-  (no_connect
-    (at 289.56 40.64)
-    (uuid "3b5f1e92-5936-51dc-b9a0-537b24b12575")
+    (uuid "331ef9cc-3d28-50d6-b42d-af980bca72b1")
   )
   (wire
     (pts
@@ -7468,7 +7445,7 @@
       (width 0)
       (type default)
     )
-    (uuid "354713cd-f802-5489-8d90-89b5a65891a7")
+    (uuid "71683a97-4b09-5f47-a91e-ce7ac3ff421a")
   )
   (symbol
     (lib_id "power:+5V")
@@ -7477,7 +7454,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "93fdcacc-b419-58f9-a5ac-ee9fcea21b4e")
+    (uuid "3b5f1e92-5936-51dc-b9a0-537b24b12575")
     (property "Reference" "#PWR004"
       (at 281.94 38.1 0)
       (effects
@@ -7511,7 +7488,7 @@
       )
     )
     (pin "1"
-      (uuid "8bac6ee7-6824-5a81-bf67-4bb8d8e5d1b7")
+      (uuid "354713cd-f802-5489-8d90-89b5a65891a7")
     )
     (instances
       (project "karaca_controller"
@@ -7522,16 +7499,38 @@
       )
     )
   )
+  (wire
+    (pts
+      (xy 281.94 55.88)
+      (xy 281.94 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "93fdcacc-b419-58f9-a5ac-ee9fcea21b4e")
+  )
+  (label "RLY_COIL_N"
+    (at 281.94 58.42 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right bottom)
+    )
+    (uuid "8bac6ee7-6824-5a81-bf67-4bb8d8e5d1b7")
+  )
   (symbol
     (lib_id "Device:D")
-    (at 328.93 39.37 0)
+    (at 335.28 39.37 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "af3104ed-173f-55e5-934d-7e7952e1d21a")
     (property "Reference" "D1"
-      (at 328.93 33.63 0)
+      (at 335.28 33.63 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7539,15 +7538,15 @@
       )
     )
     (property "Value" "1N4148W"
-      (at 328.93 35.83 0)
+      (at 335.28 35.83 0)
       (effects
         (font
           (size 1.27 1.27)
         )
       )
     )
-    (property "Footprint" ""
-      (at 328.93 39.37 0)
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 335.28 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7555,7 +7554,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 328.93 39.37 0)
+      (at 335.28 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7579,8 +7578,8 @@
   )
   (wire
     (pts
-      (xy 325.12 39.37)
-      (xy 322.58 39.37)
+      (xy 331.47 39.37)
+      (xy 328.93 39.37)
     )
     (stroke
       (width 0)
@@ -7590,14 +7589,14 @@
   )
   (symbol
     (lib_id "power:+5V")
-    (at 322.58 39.37 90)
+    (at 328.93 39.37 90)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "5cdd0e91-64e6-5880-98aa-e42b00d7c83f")
     (property "Reference" "#PWR005"
-      (at 322.58 39.37 0)
+      (at 328.93 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7605,7 +7604,7 @@
       )
     )
     (property "Value" "+5V"
-      (at 317.5 39.37 0)
+      (at 323.85 39.37 0)
       (effects
         (font
           (size 1 1)
@@ -7613,7 +7612,7 @@
       )
     )
     (property "Footprint" ""
-      (at 322.58 39.37 0)
+      (at 328.93 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7621,7 +7620,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 322.58 39.37 0)
+      (at 328.93 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7642,8 +7641,8 @@
   )
   (wire
     (pts
-      (xy 332.74 39.37)
-      (xy 335.28 39.37)
+      (xy 339.09 39.37)
+      (xy 341.63 39.37)
     )
     (stroke
       (width 0)
@@ -7652,7 +7651,7 @@
     (uuid "217a0594-713b-5dfa-ad9a-fb174169eb8a")
   )
   (label "RLY_COIL_N"
-    (at 335.28 39.37 0)
+    (at 341.63 39.37 0)
     (fields_autoplaced)
     (effects
       (font
@@ -7664,14 +7663,14 @@
   )
   (symbol
     (lib_id "Transistor_FET:AO3400A")
-    (at 369.57 52.07 0)
+    (at 375.92 52.07 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "c9594a35-509c-511d-b4e7-091e8df6661f")
     (property "Reference" "Q1"
-      (at 374.65 50.8 0)
+      (at 381 50.8 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7680,7 +7679,7 @@
       )
     )
     (property "Value" "AO3400A"
-      (at 374.65 53.34 0)
+      (at 381 53.34 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7688,8 +7687,8 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
-      (at 369.57 52.07 0)
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 375.92 52.07 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7697,7 +7696,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 369.57 52.07 0)
+      (at 375.92 52.07 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7724,8 +7723,8 @@
   )
   (wire
     (pts
-      (xy 364.49 52.07)
-      (xy 361.95 52.07)
+      (xy 370.84 52.07)
+      (xy 368.3 52.07)
     )
     (stroke
       (width 0)
@@ -7734,7 +7733,7 @@
     (uuid "e769098d-bd54-5b03-bac8-feaa0792e0ed")
   )
   (label "WDT_GATE"
-    (at 361.95 52.07 180)
+    (at 368.3 52.07 180)
     (fields_autoplaced)
     (effects
       (font
@@ -7746,8 +7745,8 @@
   )
   (wire
     (pts
-      (xy 372.11 57.15)
-      (xy 372.11 59.69)
+      (xy 378.46 57.15)
+      (xy 378.46 59.69)
     )
     (stroke
       (width 0)
@@ -7757,14 +7756,14 @@
   )
   (symbol
     (lib_id "power:GND")
-    (at 372.11 59.69 0)
+    (at 378.46 59.69 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "3ea88cec-1880-5b51-8e4a-3c9428a2a789")
     (property "Reference" "#PWR006"
-      (at 372.11 59.69 0)
+      (at 378.46 59.69 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7772,7 +7771,7 @@
       )
     )
     (property "Value" "GND"
-      (at 372.11 64.77 0)
+      (at 378.46 64.77 0)
       (effects
         (font
           (size 1 1)
@@ -7780,7 +7779,7 @@
       )
     )
     (property "Footprint" ""
-      (at 372.11 59.69 0)
+      (at 378.46 59.69 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7788,7 +7787,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 372.11 59.69 0)
+      (at 378.46 59.69 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7809,8 +7808,8 @@
   )
   (wire
     (pts
-      (xy 372.11 46.99)
-      (xy 372.11 44.45)
+      (xy 378.46 46.99)
+      (xy 378.46 44.45)
     )
     (stroke
       (width 0)
@@ -7819,7 +7818,7 @@
     (uuid "a4b7e8d4-efff-5a3f-8a9d-8879517f83dc")
   )
   (label "RLY_COIL_N"
-    (at 372.11 44.45 90)
+    (at 378.46 44.45 90)
     (fields_autoplaced)
     (effects
       (font
@@ -7831,14 +7830,14 @@
   )
   (symbol
     (lib_id "Device:C")
-    (at 389.89 49.53 0)
+    (at 397.51 49.53 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "308176f7-ad4a-5269-a4e6-5cfa053e2385")
     (property "Reference" "C1"
-      (at 392.43 48.26 0)
+      (at 400.05 48.26 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7847,7 +7846,7 @@
       )
     )
     (property "Value" "1uF"
-      (at 392.43 50.8 0)
+      (at 400.05 50.8 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7855,8 +7854,8 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
-      (at 389.89 49.53 0)
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 397.51 49.53 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7864,7 +7863,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 389.89 49.53 0)
+      (at 397.51 49.53 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7888,8 +7887,8 @@
   )
   (wire
     (pts
-      (xy 389.89 45.72)
-      (xy 389.89 43.18)
+      (xy 397.51 45.72)
+      (xy 397.51 43.18)
     )
     (stroke
       (width 0)
@@ -7898,7 +7897,7 @@
     (uuid "068f7860-72e0-5da6-a382-f27a2450adf5")
   )
   (label "WDT_PULSE"
-    (at 389.89 43.18 90)
+    (at 397.51 43.18 90)
     (fields_autoplaced)
     (effects
       (font
@@ -7910,8 +7909,8 @@
   )
   (wire
     (pts
-      (xy 389.89 53.34)
-      (xy 389.89 55.88)
+      (xy 397.51 53.34)
+      (xy 397.51 55.88)
     )
     (stroke
       (width 0)
@@ -7920,7 +7919,7 @@
     (uuid "782aa472-7394-57df-b984-bb9d282ac91d")
   )
   (label "WDT_AC"
-    (at 389.89 55.88 270)
+    (at 397.51 55.88 270)
     (fields_autoplaced)
     (effects
       (font
@@ -7932,30 +7931,30 @@
   )
   (symbol
     (lib_id "Device:D_Schottky")
-    (at 416.56 39.37 0)
+    (at 422.91 39.37 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "ddb4e807-2208-5e29-b5dc-993094098dc8")
     (property "Reference" "D2"
-      (at 416.56 33.63 0)
+      (at 422.91 33.63 0)
       (effects
         (font
           (size 1.27 1.27)
         )
       )
     )
-    (property "Value" "BAT54"
-      (at 416.56 35.83 0)
+    (property "Value" "B5819W"
+      (at 422.91 35.83 0)
       (effects
         (font
           (size 1.27 1.27)
         )
       )
     )
-    (property "Footprint" ""
-      (at 416.56 39.37 0)
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 422.91 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7963,7 +7962,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 416.56 39.37 0)
+      (at 422.91 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -7987,8 +7986,8 @@
   )
   (wire
     (pts
-      (xy 412.75 39.37)
-      (xy 410.21 39.37)
+      (xy 419.1 39.37)
+      (xy 416.56 39.37)
     )
     (stroke
       (width 0)
@@ -7997,7 +7996,7 @@
     (uuid "1cfa7ca7-0d60-5329-b4cb-6ab7c2c8227c")
   )
   (label "WDT_AC"
-    (at 410.21 39.37 180)
+    (at 416.56 39.37 180)
     (fields_autoplaced)
     (effects
       (font
@@ -8009,8 +8008,8 @@
   )
   (wire
     (pts
-      (xy 420.37 39.37)
-      (xy 422.91 39.37)
+      (xy 426.72 39.37)
+      (xy 429.26 39.37)
     )
     (stroke
       (width 0)
@@ -8020,14 +8019,14 @@
   )
   (symbol
     (lib_id "power:GND")
-    (at 422.91 39.37 90)
+    (at 429.26 39.37 90)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "9eee041b-a251-55ab-8471-31e8c8f3f80c")
     (property "Reference" "#PWR007"
-      (at 422.91 39.37 0)
+      (at 429.26 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8035,7 +8034,7 @@
       )
     )
     (property "Value" "GND"
-      (at 427.99 39.37 0)
+      (at 434.34 39.37 0)
       (effects
         (font
           (size 1 1)
@@ -8043,7 +8042,7 @@
       )
     )
     (property "Footprint" ""
-      (at 422.91 39.37 0)
+      (at 429.26 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8051,7 +8050,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 422.91 39.37 0)
+      (at 429.26 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8072,30 +8071,30 @@
   )
   (symbol
     (lib_id "Device:D_Schottky")
-    (at 448.31 39.37 0)
+    (at 454.66 39.37 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "66eb6290-5444-5240-a649-c0ee1662019e")
     (property "Reference" "D3"
-      (at 448.31 33.63 0)
+      (at 454.66 33.63 0)
       (effects
         (font
           (size 1.27 1.27)
         )
       )
     )
-    (property "Value" "BAT54"
-      (at 448.31 35.83 0)
+    (property "Value" "B5819W"
+      (at 454.66 35.83 0)
       (effects
         (font
           (size 1.27 1.27)
         )
       )
     )
-    (property "Footprint" ""
-      (at 448.31 39.37 0)
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 454.66 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8103,7 +8102,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 448.31 39.37 0)
+      (at 454.66 39.37 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8127,8 +8126,8 @@
   )
   (wire
     (pts
-      (xy 444.5 39.37)
-      (xy 441.96 39.37)
+      (xy 450.85 39.37)
+      (xy 448.31 39.37)
     )
     (stroke
       (width 0)
@@ -8137,7 +8136,7 @@
     (uuid "57557d28-dc60-5db1-aea7-1e989043d22d")
   )
   (label "WDT_GATE"
-    (at 441.96 39.37 180)
+    (at 448.31 39.37 180)
     (fields_autoplaced)
     (effects
       (font
@@ -8149,8 +8148,8 @@
   )
   (wire
     (pts
-      (xy 452.12 39.37)
-      (xy 454.66 39.37)
+      (xy 458.47 39.37)
+      (xy 461.01 39.37)
     )
     (stroke
       (width 0)
@@ -8159,7 +8158,7 @@
     (uuid "a8c1fb17-539e-5464-9526-a5060d9f6eb1")
   )
   (label "WDT_AC"
-    (at 454.66 39.37 0)
+    (at 461.01 39.37 0)
     (fields_autoplaced)
     (effects
       (font
@@ -8171,14 +8170,14 @@
   )
   (symbol
     (lib_id "Device:C")
-    (at 468.63 48.26 0)
+    (at 474.98 48.26 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "aaba0e3e-18b6-5917-9b78-40563745335b")
     (property "Reference" "C2"
-      (at 471.17 46.99 0)
+      (at 477.52 46.99 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8187,7 +8186,7 @@
       )
     )
     (property "Value" "1uF"
-      (at 471.17 49.53 0)
+      (at 477.52 49.53 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8195,8 +8194,8 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
-      (at 468.63 48.26 0)
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 474.98 48.26 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8204,7 +8203,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 468.63 48.26 0)
+      (at 474.98 48.26 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8228,8 +8227,8 @@
   )
   (wire
     (pts
-      (xy 468.63 44.45)
-      (xy 468.63 41.91)
+      (xy 474.98 44.45)
+      (xy 474.98 41.91)
     )
     (stroke
       (width 0)
@@ -8238,7 +8237,7 @@
     (uuid "48bea6a4-d1cb-5bac-978c-3e4b007168ac")
   )
   (label "WDT_GATE"
-    (at 468.63 41.91 90)
+    (at 474.98 41.91 90)
     (fields_autoplaced)
     (effects
       (font
@@ -8250,8 +8249,8 @@
   )
   (wire
     (pts
-      (xy 468.63 52.07)
-      (xy 468.63 54.61)
+      (xy 474.98 52.07)
+      (xy 474.98 54.61)
     )
     (stroke
       (width 0)
@@ -8261,14 +8260,14 @@
   )
   (symbol
     (lib_id "power:GND")
-    (at 468.63 54.61 0)
+    (at 474.98 54.61 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "70268a50-87b6-5f70-81eb-b551526f7736")
     (property "Reference" "#PWR008"
-      (at 468.63 54.61 0)
+      (at 474.98 54.61 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8276,7 +8275,7 @@
       )
     )
     (property "Value" "GND"
-      (at 468.63 59.69 0)
+      (at 474.98 59.69 0)
       (effects
         (font
           (size 1 1)
@@ -8284,7 +8283,7 @@
       )
     )
     (property "Footprint" ""
-      (at 468.63 54.61 0)
+      (at 474.98 54.61 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8292,7 +8291,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 468.63 54.61 0)
+      (at 474.98 54.61 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8313,14 +8312,14 @@
   )
   (symbol
     (lib_id "Device:R")
-    (at 482.6 48.26 0)
+    (at 490.22 48.26 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "e6e2045c-9583-5796-b962-d04a669696ce")
     (property "Reference" "R1"
-      (at 485.14 46.99 0)
+      (at 492.76 46.99 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8329,7 +8328,7 @@
       )
     )
     (property "Value" "100k"
-      (at 485.14 49.53 0)
+      (at 492.76 49.53 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8337,8 +8336,8 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
-      (at 482.6 48.26 0)
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 490.22 48.26 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8346,7 +8345,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 482.6 48.26 0)
+      (at 490.22 48.26 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8370,8 +8369,8 @@
   )
   (wire
     (pts
-      (xy 482.6 44.45)
-      (xy 482.6 41.91)
+      (xy 490.22 44.45)
+      (xy 490.22 41.91)
     )
     (stroke
       (width 0)
@@ -8380,7 +8379,7 @@
     (uuid "cc5a2ccf-6dee-503e-b555-1df6958f939f")
   )
   (label "WDT_GATE"
-    (at 482.6 41.91 90)
+    (at 490.22 41.91 90)
     (fields_autoplaced)
     (effects
       (font
@@ -8392,8 +8391,8 @@
   )
   (wire
     (pts
-      (xy 482.6 52.07)
-      (xy 482.6 54.61)
+      (xy 490.22 52.07)
+      (xy 490.22 54.61)
     )
     (stroke
       (width 0)
@@ -8403,14 +8402,14 @@
   )
   (symbol
     (lib_id "power:GND")
-    (at 482.6 54.61 0)
+    (at 490.22 54.61 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "4d1e6c51-ae2d-5368-981f-ea6b857206db")
     (property "Reference" "#PWR009"
-      (at 482.6 54.61 0)
+      (at 490.22 54.61 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8418,7 +8417,7 @@
       )
     )
     (property "Value" "GND"
-      (at 482.6 59.69 0)
+      (at 490.22 59.69 0)
       (effects
         (font
           (size 1 1)
@@ -8426,7 +8425,7 @@
       )
     )
     (property "Footprint" ""
-      (at 482.6 54.61 0)
+      (at 490.22 54.61 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8434,7 +8433,7 @@
       )
     )
     (property "Datasheet" ""
-      (at 482.6 54.61 0)
+      (at 490.22 54.61 0)
       (effects
         (font
           (size 1.27 1.27)
@@ -8512,7 +8511,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 541.02 52.07 0)
       (effects
         (font
@@ -8611,7 +8610,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_DIP:DIP-6_W10.16mm"
       (at 577.85 41.91 0)
       (effects
         (font
@@ -8809,7 +8808,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
       (at 608.33 44.45 0)
       (effects
         (font
@@ -8910,7 +8909,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
       (at 643.89 44.45 0)
       (effects
         (font
@@ -9036,7 +9035,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_1206_3216Metric"
       (at 666.75 48.26 0)
       (effects
         (font
@@ -9137,7 +9136,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
       (at 701.04 34.29 0)
       (effects
         (font
@@ -9238,7 +9237,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 541.02 97.79 0)
       (effects
         (font
@@ -9337,7 +9336,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_DIP:DIP-6_W10.16mm"
       (at 577.85 86.36 0)
       (effects
         (font
@@ -9535,7 +9534,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
       (at 608.33 88.9 0)
       (effects
         (font
@@ -9636,7 +9635,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
       (at 643.89 88.9 0)
       (effects
         (font
@@ -9762,7 +9761,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_1206_3216Metric"
       (at 666.75 93.98 0)
       (effects
         (font
@@ -9863,7 +9862,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
       (at 701.04 80.01 0)
       (effects
         (font
@@ -9997,7 +9996,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
       (at 24.13 162.56 0)
       (effects
         (font
@@ -10098,7 +10097,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
       (at 45.72 162.56 0)
       (effects
         (font
@@ -10197,7 +10196,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_DIP:DIP-4_W10.16mm"
       (at 80.01 160.02 0)
       (effects
         (font
@@ -10389,7 +10388,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 104.14 160.02 0)
       (effects
         (font
@@ -10552,7 +10551,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
       (at 214.63 157.48 0)
       (effects
         (font
@@ -10801,7 +10800,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
       (at 234.95 160.02 0)
       (effects
         (font
@@ -10984,7 +10983,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 255.27 160.02 0)
       (effects
         (font
@@ -11167,7 +11166,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 271.78 160.02 0)
       (effects
         (font
@@ -11350,7 +11349,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 287.02 160.02 0)
       (effects
         (font
@@ -11533,7 +11532,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
       (at 303.53 160.02 0)
       (effects
         (font
@@ -11675,7 +11674,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 323.85 163.83 0)
       (effects
         (font
@@ -11850,7 +11849,7 @@
         (justify right)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
       (at 469.9 185.42 0)
       (effects
         (font
@@ -12910,7 +12909,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 506.73 160.02 0)
       (effects
         (font
@@ -13052,7 +13051,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 521.97 160.02 0)
       (effects
         (font
@@ -13192,7 +13191,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
       (at 544.83 157.48 0)
       (effects
         (font
@@ -13334,7 +13333,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 562.61 160.02 0)
       (effects
         (font
@@ -13474,7 +13473,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
       (at 588.01 157.48 0)
       (effects
         (font
@@ -13616,7 +13615,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
       (at 617.22 157.48 0)
       (effects
         (font
@@ -13899,7 +13898,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 647.7 168.91 0)
       (effects
         (font
@@ -13998,7 +13997,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
       (at 669.29 157.48 0)
       (effects
         (font
@@ -14173,7 +14172,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
       (at 38.1 252.73 0)
       (effects
         (font
@@ -14315,7 +14314,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 57.15 260.35 0)
       (effects
         (font
@@ -14457,7 +14456,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 87.63 265.43 0)
       (effects
         (font
@@ -14558,7 +14557,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 101.6 267.97 0)
       (effects
         (font
@@ -14700,7 +14699,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
       (at 132.08 252.73 0)
       (effects
         (font
@@ -14842,7 +14841,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 161.29 260.35 0)
       (effects
         (font
@@ -14984,7 +14983,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 190.5 265.43 0)
       (effects
         (font
@@ -15085,7 +15084,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 205.74 269.24 0)
       (effects
         (font
@@ -15227,7 +15226,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
       (at 237.49 255.27 0)
       (effects
         (font
@@ -15419,7 +15418,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 283.21 260.35 0)
       (effects
         (font
@@ -15561,7 +15560,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
       (at 313.69 267.97 0)
       (effects
         (font
@@ -15728,7 +15727,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 335.28 264.16 0)
       (effects
         (font
@@ -15829,7 +15828,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 350.52 266.7 0)
       (effects
         (font
@@ -15971,7 +15970,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 365.76 260.35 0)
       (effects
         (font
@@ -16113,7 +16112,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 379.73 264.16 0)
       (effects
         (font
@@ -16255,7 +16254,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
       (at 38.1 290.83 0)
       (effects
         (font
@@ -16397,7 +16396,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 68.58 298.45 0)
       (effects
         (font
@@ -16539,7 +16538,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 82.55 302.26 0)
       (effects
         (font
@@ -16640,7 +16639,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
       (at 97.79 303.53 0)
       (effects
         (font
@@ -16815,7 +16814,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
       (at 435.61 252.73 0)
       (effects
         (font
@@ -16957,7 +16956,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
       (at 483.87 252.73 0)
       (effects
         (font
@@ -17056,7 +17055,7 @@
         )
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Diode_SMD:D_SMA"
       (at 515.62 257.81 0)
       (effects
         (font
@@ -17157,7 +17156,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
       (at 551.18 267.97 0)
       (effects
         (font
@@ -17283,7 +17282,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 572.77 266.7 0)
       (effects
         (font
@@ -17384,7 +17383,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 588.01 265.43 0)
       (effects
         (font
@@ -17485,7 +17484,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 603.25 265.43 0)
       (effects
         (font
@@ -17586,7 +17585,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 618.49 266.7 0)
       (effects
         (font
@@ -17728,7 +17727,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
       (at 650.24 255.27 0)
       (effects
         (font
@@ -17936,7 +17935,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 685.8 260.35 0)
       (effects
         (font
@@ -18078,7 +18077,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
       (at 718.82 255.27 0)
       (effects
         (font
@@ -18286,7 +18285,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 754.38 260.35 0)
       (effects
         (font
@@ -18428,7 +18427,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
       (at 784.86 255.27 0)
       (effects
         (font
@@ -18636,7 +18635,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 422.91 295.91 0)
       (effects
         (font
@@ -18778,7 +18777,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 436.88 302.26 0)
       (effects
         (font
@@ -18879,7 +18878,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 450.85 300.99 0)
       (effects
         (font
@@ -19021,7 +19020,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
       (at 482.6 290.83 0)
       (effects
         (font
@@ -19287,7 +19286,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
       (at 40.64 359.41 0)
       (effects
         (font
@@ -19611,7 +19610,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 91.44 361.95 0)
       (effects
         (font
@@ -19753,7 +19752,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 106.68 361.95 0)
       (effects
         (font
@@ -19895,7 +19894,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
       (at 123.19 361.95 0)
       (effects
         (font
@@ -20037,7 +20036,7 @@
         (justify left)
       )
     )
-    (property "Footprint" ""
+    (property "Footprint" "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
       (at 152.4 359.41 0)
       (effects
         (font
